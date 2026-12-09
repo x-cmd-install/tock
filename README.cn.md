@@ -32,8 +32,8 @@ x install tock
 
 ## 发布
 
-- **最新版本**: `v2.3.0` (2026-11-18)
-- **最近提交**: 2026-11-18
+- **最新版本**: `v2.4.0` (2026-12-09)
+- **最近提交**: 2026-12-09
 - **Release 含资产**: 5 个
 
 ## 流行度
@@ -42,28 +42,37 @@ x install tock
 
 ## 累计统计
 
-- **发布数**: 63 · **已合并 PR**: 89 · **开放 PR**: 3 · **已关闭 issue**: 34 · **开放 issue**: 1 · **提交数**: 121
+- **发布数**: 64 · **已合并 PR**: 94 · **开放 PR**: 0 · **已关闭 issue**: 34 · **开放 issue**: 1 · **提交数**: 126
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 4 | 13 | 3 | 2 | 0 | 9 |
-| last60d | 2026-10-09 | 5 | 14 | 3 | 2 | 0 | 15 |
-| 90d | 2026-09-09 | 8 | 19 | 3 | 2 | 0 | 22 |
-| last180d | 2026-06-11 | 12 | 31 | 3 | 3 | 0 | 31 |
-| 360d | 2025-12-13 | 59 | 85 | 3 | 33 | 1 | 109 |
-| last720d | 2024-12-18 | 63 | 89 | 3 | 34 | 1 | 121 |
+| 30d | 2026-11-09 | 5 | 18 | 0 | 2 | 0 | 14 |
+| last60d | 2026-10-10 | 6 | 19 | 0 | 2 | 0 | 20 |
+| 90d | 2026-09-10 | 9 | 24 | 0 | 2 | 0 | 27 |
+| last180d | 2026-06-12 | 13 | 36 | 0 | 3 | 0 | 36 |
+| 360d | 2025-12-14 | 60 | 89 | 0 | 33 | 1 | 114 |
+| last720d | 2024-12-19 | 64 | 94 | 0 | 34 | 1 | 126 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/kriuchkov/tock/releases/download/v2.3.0/checksums.txt) | 364 B | `other` |
-| [tock_Darwin_arm64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.3.0/tock_Darwin_arm64.tar.gz) | 6.4 MiB | `native/darwin/arm64` |
-| [tock_Darwin_x86_64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.3.0/tock_Darwin_x86_64.tar.gz) | 6.9 MiB | `native/darwin/x64` |
-| [tock_Linux_arm64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.3.0/tock_Linux_arm64.tar.gz) | 5.4 MiB | `native/linux/arm64` |
-| [tock_Linux_x86_64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.3.0/tock_Linux_x86_64.tar.gz) | 5.9 MiB | `native/linux/x64` |
+| [checksums.txt](https://github.com/kriuchkov/tock/releases/download/v2.4.0/checksums.txt) | 364 B | `other` |
+| [tock_Darwin_arm64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.4.0/tock_Darwin_arm64.tar.gz) | 6.6 MiB | `native/darwin/arm64` |
+| [tock_Darwin_x86_64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.4.0/tock_Darwin_x86_64.tar.gz) | 7.1 MiB | `native/darwin/x64` |
+| [tock_Linux_arm64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.4.0/tock_Linux_arm64.tar.gz) | 5.4 MiB | `native/linux/arm64` |
+| [tock_Linux_x86_64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.4.0/tock_Linux_x86_64.tar.gz) | 6.0 MiB | `native/linux/x64` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/tock) 上共有 **5** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.3.0` | ✅ latest |
+| Nix unstable | `2.1.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -74,4 +83,4 @@ tock 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T10:47:17Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T11:02:25Z._
