@@ -48,12 +48,12 @@ Total: **42,345** lines of code across **213** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 5 | 18 | 0 | 2 | 0 | 14 |
-| last60d | 2026-10-10 | 6 | 19 | 0 | 2 | 0 | 20 |
-| 90d | 2026-09-10 | 9 | 24 | 0 | 2 | 0 | 27 |
-| last180d | 2026-06-12 | 13 | 36 | 0 | 3 | 0 | 36 |
-| 360d | 2025-12-14 | 60 | 89 | 0 | 33 | 1 | 114 |
-| last720d | 2024-12-19 | 64 | 94 | 0 | 34 | 1 | 126 |
+| 30d | 2026-11-10 | 5 | 16 | 0 | 0 | 0 | 14 |
+| last60d | 2026-10-11 | 6 | 19 | 0 | 2 | 0 | 20 |
+| 90d | 2026-09-11 | 9 | 24 | 0 | 2 | 0 | 27 |
+| last180d | 2026-06-13 | 13 | 36 | 0 | 3 | 0 | 36 |
+| 360d | 2025-12-15 | 59 | 89 | 0 | 33 | 1 | 114 |
+| last720d | 2024-12-20 | 64 | 94 | 0 | 34 | 1 | 126 |
 
 ## Release assets
 
@@ -71,7 +71,7 @@ Reported by **5** distros on [repology.org](https://repology.org/project/tock). 
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Homebrew | `2.3.0` | ✅ latest |
+| Homebrew | `2.4.0` | ✅ latest |
 | Nix unstable | `2.1.0` | ⚠️ outdated |
 
 ## Improve this data
@@ -83,4 +83,4 @@ Install metadata for tock lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:02:24Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:27:21Z._
