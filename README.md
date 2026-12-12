@@ -48,12 +48,12 @@ Total: **42,345** lines of code across **213** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 4 | 14 | 0 | 0 | 0 | 14 |
-| last60d | 2026-10-12 | 6 | 19 | 0 | 2 | 0 | 20 |
-| 90d | 2026-09-12 | 9 | 24 | 0 | 2 | 0 | 27 |
-| last180d | 2026-06-14 | 13 | 36 | 0 | 3 | 0 | 36 |
-| 360d | 2025-12-16 | 59 | 89 | 0 | 33 | 1 | 114 |
-| last720d | 2024-12-21 | 64 | 94 | 0 | 34 | 1 | 126 |
+| 30d | 2026-11-12 | 4 | 14 | 0 | 0 | 0 | 14 |
+| last60d | 2026-10-13 | 6 | 19 | 0 | 2 | 0 | 20 |
+| 90d | 2026-09-13 | 9 | 24 | 0 | 2 | 0 | 27 |
+| last180d | 2026-06-15 | 13 | 36 | 0 | 3 | 0 | 36 |
+| 360d | 2025-12-17 | 59 | 89 | 0 | 33 | 1 | 114 |
+| last720d | 2024-12-22 | 64 | 94 | 0 | 34 | 1 | 126 |
 
 ## Release assets
 
@@ -65,15 +65,6 @@ Total: **42,345** lines of code across **213** files in the top 5 languages.
 | [tock_Linux_arm64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.4.0/tock_Linux_arm64.tar.gz) | 5.4 MiB | `native/linux/arm64` |
 | [tock_Linux_x86_64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.4.0/tock_Linux_x86_64.tar.gz) | 6.0 MiB | `native/linux/x64` |
 
-## Distribution status
-
-Reported by **5** distros on [repology.org](https://repology.org/project/tock). **2** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.4.0` | ✅ latest |
-| Nix unstable | `2.1.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for tock lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tock` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +74,4 @@ Install metadata for tock lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:01:21Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:47:46Z._
