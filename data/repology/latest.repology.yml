@@ -1,19 +1,7 @@
-- repo: aur
-  srcname: tock-bin
-  binname: tock-bin
-  visiblename: tock-bin
-  version: 2.4.0
-  origversion: 2.4.0-1
-  status: newest
-  summary: A powerful time tracking tool for the command line
-  maintainers:
-    - dominiquini@aur
-  licenses:
-    - GPL-3.0
 - repo: homebrew
   srcname: tock
   visiblename: tock
-  version: 2.4.0
+  version: 2.5.0
   origversion: null
   status: newest
   summary: Powerful time tracking tool for the command-line
@@ -24,6 +12,18 @@
   origversion: null
   status: rolling
   summary: Powerful time tracking tool for the command-line
+- repo: aur
+  srcname: tock-bin
+  binname: tock-bin
+  visiblename: tock-bin
+  version: 2.5.0
+  origversion: 2.5.0-1
+  status: newest
+  summary: A powerful time tracking tool for the command line
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - GPL-3.0
 - repo: nix_stable_26_11
   srcname: tock
   visiblename: tock
