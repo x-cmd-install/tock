@@ -32,38 +32,38 @@ Total: **42,345** lines of code across **213** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.4.0` (2026-12-09)
-- **Last commit**: 2026-12-09
+- **Latest**: `v2.5.0` (2026-12-17)
+- **Last commit**: 2026-12-17
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 517 · **Forks**: 27 · **Open issues**: 35 · **Contributors**: 10
+- **Stars**: 518 · **Forks**: 27 · **Open issues**: 35 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 94 · **Open PRs**: 4 · **Closed issues**: 34 · **Open issues**: 1 · **Commits**: 126
+- **Releases**: 65 · **Merged PRs**: 98 · **Open PRs**: 0 · **Closed issues**: 34 · **Open issues**: 1 · **Commits**: 130
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 3 | 11 | 4 | 0 | 0 | 5 |
-| last60d | 2026-10-18 | 6 | 19 | 4 | 2 | 0 | 20 |
-| 90d | 2026-09-18 | 9 | 24 | 4 | 2 | 0 | 27 |
-| last180d | 2026-06-20 | 13 | 36 | 4 | 3 | 0 | 36 |
-| 360d | 2025-12-22 | 54 | 85 | 4 | 30 | 1 | 104 |
-| last720d | 2024-12-27 | 64 | 94 | 4 | 34 | 1 | 126 |
+| 30d | 2026-11-18 | 3 | 9 | 0 | 0 | 0 | 9 |
+| last60d | 2026-10-19 | 7 | 23 | 0 | 2 | 0 | 24 |
+| 90d | 2026-09-19 | 10 | 28 | 0 | 2 | 0 | 31 |
+| last180d | 2026-06-21 | 14 | 40 | 0 | 3 | 0 | 40 |
+| 360d | 2025-12-23 | 52 | 89 | 0 | 29 | 1 | 108 |
+| last720d | 2024-12-28 | 65 | 98 | 0 | 34 | 1 | 130 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/kriuchkov/tock/releases/download/v2.4.0/checksums.txt) | 364 B | `other` |
-| [tock_Darwin_arm64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.4.0/tock_Darwin_arm64.tar.gz) | 6.6 MiB | `native/darwin/arm64` |
-| [tock_Darwin_x86_64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.4.0/tock_Darwin_x86_64.tar.gz) | 7.1 MiB | `native/darwin/x64` |
-| [tock_Linux_arm64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.4.0/tock_Linux_arm64.tar.gz) | 5.4 MiB | `native/linux/arm64` |
-| [tock_Linux_x86_64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.4.0/tock_Linux_x86_64.tar.gz) | 6.0 MiB | `native/linux/x64` |
+| [checksums.txt](https://github.com/kriuchkov/tock/releases/download/v2.5.0/checksums.txt) | 364 B | `other` |
+| [tock_Darwin_arm64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.5.0/tock_Darwin_arm64.tar.gz) | 6.6 MiB | `native/darwin/arm64` |
+| [tock_Darwin_x86_64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.5.0/tock_Darwin_x86_64.tar.gz) | 7.1 MiB | `native/darwin/x64` |
+| [tock_Linux_arm64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.5.0/tock_Linux_arm64.tar.gz) | 5.4 MiB | `native/linux/arm64` |
+| [tock_Linux_x86_64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.5.0/tock_Linux_x86_64.tar.gz) | 6.0 MiB | `native/linux/x64` |
 
 ## Distribution status
 
@@ -71,7 +71,7 @@ Reported by **5** distros on [repology.org](https://repology.org/project/tock). 
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Homebrew | `2.4.0` | ✅ latest |
+| Homebrew | `2.5.0` | ✅ latest |
 | Nix unstable | `2.1.0` | ⚠️ outdated |
 
 ## Improve this data
@@ -83,4 +83,4 @@ Install metadata for tock lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T05:48:44Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:00:30Z._
