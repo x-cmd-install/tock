@@ -42,18 +42,18 @@ x install tock
 
 ## 累计统计
 
-- **发布数**: 65 · **已合并 PR**: 98 · **开放 PR**: 0 · **已关闭 issue**: 34 · **开放 issue**: 1 · **提交数**: 130
+- **发布数**: 65 · **已合并 PR**: 98 · **开放 PR**: 1 · **已关闭 issue**: 34 · **开放 issue**: 1 · **提交数**: 130
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 9 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-23 | 7 | 22 | 0 | 2 | 0 | 22 |
-| 90d | 2026-09-23 | 10 | 28 | 0 | 2 | 0 | 31 |
-| last180d | 2026-06-25 | 14 | 39 | 0 | 3 | 0 | 39 |
-| 360d | 2025-12-27 | 52 | 89 | 0 | 28 | 1 | 108 |
-| last720d | 2025-01-01 | 65 | 98 | 0 | 34 | 1 | 130 |
+| 30d | 2026-11-23 | 2 | 9 | 1 | 0 | 0 | 9 |
+| last60d | 2026-10-24 | 6 | 22 | 1 | 2 | 0 | 22 |
+| 90d | 2026-09-24 | 10 | 28 | 1 | 2 | 0 | 31 |
+| last180d | 2026-06-26 | 14 | 39 | 1 | 3 | 0 | 39 |
+| 360d | 2025-12-28 | 52 | 89 | 1 | 28 | 1 | 108 |
+| last720d | 2025-01-02 | 65 | 98 | 1 | 34 | 1 | 130 |
 
 ## Release 资产
 
@@ -65,6 +65,15 @@ x install tock
 | [tock_Linux_arm64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.5.0/tock_Linux_arm64.tar.gz) | 5.4 MiB | `native/linux/arm64` |
 | [tock_Linux_x86_64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.5.0/tock_Linux_x86_64.tar.gz) | 6.0 MiB | `native/linux/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/tock) 上共有 **6** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.5.0` | ✅ latest |
+| Nix unstable | `2.1.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 tock 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `tock` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -74,4 +83,4 @@ tock 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T06:31:50Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T05:48:43Z._
