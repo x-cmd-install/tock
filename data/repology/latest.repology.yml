@@ -58,3 +58,27 @@
     - ricardomapurungajunior@gmail.com
   licenses:
     - GPL-3.0-only
+- repo: vaur
+  srcname: tock
+  binname: tock
+  visiblename: tock
+  version: 2.5.0
+  origversion: 2.5.0-1
+  status: newest
+  summary: Powerful time tracking tool for the command line with an interactive TUI
+  maintainers:
+    - crabvk@aur
+  licenses:
+    - GPL-3.0-only
+- repo: vaur
+  srcname: tock-bin
+  binname: tock-bin
+  visiblename: tock-bin
+  version: 2.5.0
+  origversion: 2.5.0-1
+  status: newest
+  summary: A powerful time tracking tool for the command line
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - GPL-3.0
