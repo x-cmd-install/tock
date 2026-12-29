@@ -38,22 +38,22 @@ Total: **42,345** lines of code across **213** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 519 · **Forks**: 27 · **Open issues**: 35 · **Contributors**: 10
+- **Stars**: 519 · **Forks**: 28 · **Open issues**: 35 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 65 · **Merged PRs**: 98 · **Open PRs**: 1 · **Closed issues**: 34 · **Open issues**: 1 · **Commits**: 130
+- **Releases**: 65 · **Merged PRs**: 98 · **Open PRs**: 2 · **Closed issues**: 34 · **Open issues**: 1 · **Commits**: 130
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 7 | 1 | 0 | 0 | 9 |
-| last60d | 2026-10-29 | 6 | 22 | 1 | 2 | 0 | 22 |
-| 90d | 2026-09-29 | 10 | 26 | 1 | 2 | 0 | 28 |
-| last180d | 2026-07-01 | 14 | 39 | 1 | 3 | 0 | 39 |
-| 360d | 2026-01-02 | 52 | 89 | 1 | 27 | 1 | 105 |
-| last720d | 2025-01-07 | 65 | 98 | 1 | 34 | 1 | 130 |
+| 30d | 2026-11-29 | 2 | 7 | 2 | 0 | 0 | 9 |
+| last60d | 2026-10-30 | 6 | 22 | 2 | 2 | 0 | 22 |
+| 90d | 2026-09-30 | 10 | 26 | 2 | 2 | 0 | 28 |
+| last180d | 2026-07-02 | 14 | 39 | 2 | 3 | 0 | 39 |
+| 360d | 2026-01-03 | 52 | 89 | 2 | 27 | 1 | 105 |
+| last720d | 2025-01-08 | 65 | 98 | 2 | 34 | 1 | 130 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for tock lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:57:37Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:01:15Z._
