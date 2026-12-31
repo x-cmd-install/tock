@@ -2,8 +2,8 @@
   srcname: tock
   binname: tock
   visiblename: tock
-  version: 2.5.0
-  origversion: 2.5.0-1
+  version: 2.6.0
+  origversion: 2.6.0-1
   status: newest
   summary: Powerful time tracking tool for the command line with an interactive TUI
   maintainers:
@@ -14,8 +14,8 @@
   srcname: tock-bin
   binname: tock-bin
   visiblename: tock-bin
-  version: 2.5.0
-  origversion: 2.5.0-1
+  version: 2.6.0
+  origversion: 2.6.0-1
   status: newest
   summary: A powerful time tracking tool for the command line
   maintainers:
@@ -25,7 +25,7 @@
 - repo: homebrew
   srcname: tock
   visiblename: tock
-  version: 2.5.0
+  version: 2.6.0
   origversion: null
   status: newest
   summary: Powerful time tracking tool for the command-line
@@ -64,7 +64,7 @@
   visiblename: tock
   version: 2.5.0
   origversion: 2.5.0-1
-  status: newest
+  status: outdated
   summary: Powerful time tracking tool for the command line with an interactive TUI
   maintainers:
     - crabvk@aur
@@ -76,7 +76,7 @@
   visiblename: tock-bin
   version: 2.5.0
   origversion: 2.5.0-1
-  status: newest
+  status: outdated
   summary: A powerful time tracking tool for the command line
   maintainers:
     - dominiquini@aur
