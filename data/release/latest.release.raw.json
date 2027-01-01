@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 5692045,
       "digest": "sha256:eb8c85592ed89ac07027c1bf30f815a1349625d59d3d0817d502d536114820bd",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-30T08:12:28Z",
       "updated_at": "2026-12-30T08:12:37Z",
       "browser_download_url": "https://github.com/kriuchkov/tock/releases/download/v2.6.0/tock_Linux_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6293087,
       "digest": "sha256:845963069e612ad608a57a1b90cee07bda19ba1a4108cb1fd9825eee1af18294",
-      "download_count": 7,
+      "download_count": 12,
       "created_at": "2026-12-30T08:12:28Z",
       "updated_at": "2026-12-30T08:12:29Z",
       "browser_download_url": "https://github.com/kriuchkov/tock/releases/download/v2.6.0/tock_Linux_x86_64.tar.gz"

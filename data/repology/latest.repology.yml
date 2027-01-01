@@ -62,9 +62,9 @@
   srcname: tock
   binname: tock
   visiblename: tock
-  version: 2.5.0
-  origversion: 2.5.0-1
-  status: outdated
+  version: 2.6.0
+  origversion: 2.6.0-1
+  status: newest
   summary: Powerful time tracking tool for the command line with an interactive TUI
   maintainers:
     - crabvk@aur
@@ -74,9 +74,9 @@
   srcname: tock-bin
   binname: tock-bin
   visiblename: tock-bin
-  version: 2.5.0
-  origversion: 2.5.0-1
-  status: outdated
+  version: 2.6.0
+  origversion: 2.6.0-1
+  status: newest
   summary: A powerful time tracking tool for the command line
   maintainers:
     - dominiquini@aur
