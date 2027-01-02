@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 6898692,
       "digest": "sha256:596ccc05273f010ef92d91b1417f741f90546f5b2731f3eec90d60855a5c2cee",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-30T08:12:30Z",
       "updated_at": "2026-12-30T08:12:32Z",
       "browser_download_url": "https://github.com/kriuchkov/tock/releases/download/v2.6.0/tock_Darwin_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6293087,
       "digest": "sha256:845963069e612ad608a57a1b90cee07bda19ba1a4108cb1fd9825eee1af18294",
-      "download_count": 12,
+      "download_count": 20,
       "created_at": "2026-12-30T08:12:28Z",
       "updated_at": "2026-12-30T08:12:29Z",
       "browser_download_url": "https://github.com/kriuchkov/tock/releases/download/v2.6.0/tock_Linux_x86_64.tar.gz"
