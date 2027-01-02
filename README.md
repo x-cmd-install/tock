@@ -38,7 +38,7 @@ Total: **42,454** lines of code across **215** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 519 · **Forks**: 29 · **Open issues**: 35 · **Contributors**: 11
+- **Stars**: 520 · **Forks**: 29 · **Open issues**: 35 · **Contributors**: 11
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **42,454** lines of code across **215** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 8 | 3 | 0 | 0 | 11 |
-| last60d | 2026-11-02 | 7 | 24 | 3 | 2 | 0 | 24 |
-| 90d | 2026-10-03 | 9 | 26 | 3 | 2 | 0 | 30 |
-| last180d | 2026-07-05 | 15 | 41 | 3 | 3 | 0 | 41 |
-| 360d | 2026-01-06 | 53 | 90 | 3 | 27 | 1 | 107 |
-| last720d | 2025-01-11 | 66 | 100 | 3 | 34 | 1 | 132 |
+| 30d | 2026-12-03 | 3 | 8 | 3 | 0 | 0 | 11 |
+| last60d | 2026-11-03 | 7 | 24 | 3 | 2 | 0 | 24 |
+| 90d | 2026-10-04 | 9 | 26 | 3 | 2 | 0 | 30 |
+| last180d | 2026-07-06 | 15 | 41 | 3 | 3 | 0 | 41 |
+| 360d | 2026-01-07 | 53 | 87 | 3 | 25 | 1 | 107 |
+| last720d | 2025-01-12 | 66 | 100 | 3 | 34 | 1 | 132 |
 
 ## Release assets
 
@@ -65,15 +65,6 @@ Total: **42,454** lines of code across **215** files in the top 5 languages.
 | [tock_Linux_arm64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.6.0/tock_Linux_arm64.tar.gz) | 5.4 MiB | `native/linux/arm64` |
 | [tock_Linux_x86_64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.6.0/tock_Linux_x86_64.tar.gz) | 6.0 MiB | `native/linux/x64` |
 
-## Distribution status
-
-Reported by **8** distros on [repology.org](https://repology.org/project/tock). **5** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.6.0` | ✅ latest |
-| Nix unstable | `2.1.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for tock lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tock` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +74,4 @@ Install metadata for tock lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:31:02Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:51:54Z._

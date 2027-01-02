@@ -38,7 +38,7 @@ x install tock
 
 ## 流行度
 
-- **Star**: 519 · **Fork**: 29 · **开放 issue**: 35 · **贡献者**: 11
+- **Star**: 520 · **Fork**: 29 · **开放 issue**: 35 · **贡献者**: 11
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install tock
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 8 | 3 | 0 | 0 | 11 |
-| last60d | 2026-11-02 | 7 | 24 | 3 | 2 | 0 | 24 |
-| 90d | 2026-10-03 | 9 | 26 | 3 | 2 | 0 | 30 |
-| last180d | 2026-07-05 | 15 | 41 | 3 | 3 | 0 | 41 |
-| 360d | 2026-01-06 | 53 | 90 | 3 | 27 | 1 | 107 |
-| last720d | 2025-01-11 | 66 | 100 | 3 | 34 | 1 | 132 |
+| 30d | 2026-12-03 | 3 | 8 | 3 | 0 | 0 | 11 |
+| last60d | 2026-11-03 | 7 | 24 | 3 | 2 | 0 | 24 |
+| 90d | 2026-10-04 | 9 | 26 | 3 | 2 | 0 | 30 |
+| last180d | 2026-07-06 | 15 | 41 | 3 | 3 | 0 | 41 |
+| 360d | 2026-01-07 | 53 | 87 | 3 | 25 | 1 | 107 |
+| last720d | 2025-01-12 | 66 | 100 | 3 | 34 | 1 | 132 |
 
 ## Release 资产
 
@@ -65,15 +65,6 @@ x install tock
 | [tock_Linux_arm64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.6.0/tock_Linux_arm64.tar.gz) | 5.4 MiB | `native/linux/arm64` |
 | [tock_Linux_x86_64.tar.gz](https://github.com/kriuchkov/tock/releases/download/v2.6.0/tock_Linux_x86_64.tar.gz) | 6.0 MiB | `native/linux/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/tock) 上共有 **8** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `2.6.0` | ✅ latest |
-| Nix unstable | `2.1.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 tock 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `tock` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -83,4 +74,4 @@ tock 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T06:31:02Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T05:51:54Z._
